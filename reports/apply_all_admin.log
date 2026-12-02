@@ -28,3 +28,14 @@
 [2026-11-22T04:37:43Z] [INFO] [admin] === Step 3/3: Network & Ping Optimizations (apply_network_admin.ps1) ===
 [2026-11-22T04:37:51Z] [INFO] [admin] Step 3 completed cleanly (exit=0).
 [2026-11-22T04:37:51Z] [INFO] [admin] Completed apply_all_admin.ps1 cleanly (DryRun=False, Step1='APPLIED (exit=0, 4 .pow file(s))', Step2='APPLIED (exit=0)', Step3='APPLIED (exit=0)').
+[2026-11-25T14:12:00Z] [INFO] [admin] Starting apply_all_admin.ps1 (IsAdmin=False, DryRun=False, WhatIf=False, SkipVbs=False, KeepHypervisor=True, SkipDnsBenchmark=False, DnsServers=[<preserve existing>], BackupDir='C:\Users\Usuario\teamwork_projects\laptop_optimization\backups', ReportDir='C:\Users\Usuario\teamwork_projects\laptop_optimization\reports')
+[2026-11-25T14:12:00Z] [ERROR] [admin] Administrator privileges required (Se requieren permisos de Administrador). Open ONE elevated PowerShell window ("Run as administrator") and re-run apply_all_admin.ps1, or pass -DryRun / -WhatIf for read-only simulation. Exiting with code 2.
+[2026-11-25T14:12:35Z] [INFO] [admin] Starting apply_all_admin.ps1 (IsAdmin=True, DryRun=False, WhatIf=False, SkipVbs=False, KeepHypervisor=True, SkipDnsBenchmark=False, DnsServers=[<preserve existing>], BackupDir='C:\Users\Usuario\teamwork_projects\laptop_optimization\backups', ReportDir='C:\Users\Usuario\teamwork_projects\laptop_optimization\reports')
+[2026-11-25T14:12:35Z] [INFO] [admin] Pre-flight check passed: all 3 target scripts found (backup_baseline.ps1, apply_os_gpu_admin.ps1, apply_network_admin.ps1).
+[2026-11-25T14:12:35Z] [INFO] [admin] === Step 1/3: Pre-mutation elevated baseline backup (backup_baseline.ps1) ===
+[2026-11-25T14:12:35Z] [SKIP] [admin] Step 1 skipped: 4 .pow file(s) present and restore_point_info checkpoint_status='created'.
+[2026-11-25T14:12:35Z] [INFO] [admin] === Step 2/3: OS, Power, GPU, Services & VBS/HVCI (apply_os_gpu_admin.ps1) ===
+[2026-11-25T14:12:39Z] [INFO] [admin] Step 2 completed cleanly (exit=0).
+[2026-11-25T14:12:39Z] [INFO] [admin] === Step 3/3: Network & Ping Optimizations (apply_network_admin.ps1) ===
+[2026-11-25T14:12:43Z] [INFO] [admin] Step 3 completed cleanly (exit=0).
+[2026-11-25T14:12:43Z] [INFO] [admin] Completed apply_all_admin.ps1 cleanly (DryRun=False, Step1='SKIPPED (already present: 4 .pow file(s), restore_point_info checkpoint_status='created')', Step2='APPLIED (exit=0)', Step3='APPLIED (exit=0)').

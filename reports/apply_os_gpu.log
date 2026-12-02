@@ -1833,3 +1833,59 @@
 [2026-11-25T13:54:55Z] [SKIP] [user] Process 'OneDrive' is not running.
 [2026-11-25T13:54:55Z] [SKIP] [user] Process 'AMDNoiseSuppression' is not running.
 [2026-11-25T13:54:55Z] [INFO] [user] Completed apply_os_gpu_user.ps1 cleanly (DryRun=False).
+[2026-11-25T14:12:35Z] [INFO] [admin] Starting apply_os_gpu_admin.ps1 (IsAdmin=True, DryRun=False, SkipVbs=False, KeepHypervisor=True, BackupDir='C:\Users\Usuario\teamwork_projects\laptop_optimization\backups')
+[2026-11-25T14:12:35Z] [SKIP] [admin] Pre-mutation elevated backup already present (4 .pow files in 'C:\Users\Usuario\teamwork_projects\laptop_optimization\backups\power').
+[2026-11-25T14:12:35Z] [INFO] [admin] --- F7: Anti-Kernel-Power-41 Power & OS Tuning ---
+[2026-11-25T14:12:35Z] [SKIP] [admin] Active power scheme is already 'Gaming Estable (Sin Bateria)' (46476e86-f770-4378-857e-3a25bf0336b4).
+[2026-11-25T14:12:35Z] [INFO] [admin] Power guardrails (46476e86-f770-4378-857e-3a25bf0336b4): PROCTHROTTLEMIN AC=5% (target 5%), PROCTHROTTLEMAX AC=99% (target 99%, never >99%), PERFBOOSTMODE AC=0 (target 0, never >0), DISKIDLE AC=0s (target 0).
+[2026-11-25T14:12:35Z] [SKIP] [admin] Power setting 'SYSCOOLPOL' AC already 1 (DC=0 left for M3).
+[2026-11-25T14:12:35Z] [SKIP] [admin] Power setting 'USB selective suspend' AC already 0 (DC=1 left for M3).
+[2026-11-25T14:12:35Z] [SKIP] [admin] Power setting 'PCIe ASPM' AC already 0 (DC=0 left for M3).
+[2026-11-25T14:12:35Z] [INFO] [admin] Preserved MMCSS untouched: NetworkThrottlingIndex=0xFFFFFFFF, SystemResponsiveness=0.
+[2026-11-25T14:12:35Z] [APPLIED] [admin] Disabled hibernation via powercfg /h off.
+[2026-11-25T14:12:35Z] [SKIP] [admin] HKLM:\SYSTEM\CurrentControlSet\Control\Session Manager\Power\HiberbootEnabled already 0 (DWord).
+[2026-11-25T14:12:35Z] [SKIP] [admin] HKLM:\SYSTEM\CurrentControlSet\Control\Power\PowerThrottling\PowerThrottlingOff already 1 (DWord).
+[2026-11-25T14:12:35Z] [SKIP] [admin] HKLM:\SYSTEM\CurrentControlSet\Control\PriorityControl\Win32PrioritySeparation already 38 (DWord).
+[2026-11-25T14:12:35Z] [INFO] [admin] --- F8: Stability-Safe GPU & Driver Tuning ---
+[2026-11-25T14:12:35Z] [SKIP] [admin] HKLM:\SOFTWARE\Microsoft\PolicyManager\default\ApplicationManagement\AllowGameDVR\value already 0 (DWord).
+[2026-11-25T14:12:35Z] [SKIP] [admin] HKLM:\SOFTWARE\Policies\Microsoft\Windows\GameDVR\AllowGameDVR already 0 (DWord).
+[2026-11-25T14:12:35Z] [INFO] [admin] Verified AMD Radeon iGPU class key: HKLM:\SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0000
+[2026-11-25T14:12:35Z] [SKIP] [admin] HKLM:\SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0000\EnableUlps already 0 (DWord).
+[2026-11-25T14:12:35Z] [INFO] [admin] Verified NVIDIA GTX 1650 class key: HKLM:\SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0001 (no PowerMizer*/OC/UV/TdrDelay hacks applied).
+[2026-11-25T14:12:35Z] [SKIP] [admin] HKLM:\SYSTEM\CurrentControlSet\Services\nvlddmkm\Parameters\NVFBCEnable already 1 (DWord).
+[2026-11-25T14:12:37Z] [SKIP] [admin] NVAPI DRS 0x1057EB71 (Power management mode) already compliant in Base Profile (val=0x00000001, loc=0).
+[2026-11-25T14:12:37Z] [SKIP] [admin] NVAPI DRS 0x007BA09E (Maximum pre-rendered frames (Low Latency)) already compliant in Base Profile (val=0x00000001, loc=0).
+[2026-11-25T14:12:37Z] [SKIP] [admin] NVAPI DRS 0x00CE2691 (Texture filtering - Quality) already compliant in Base Profile (val=0x00000014, loc=0).
+[2026-11-25T14:12:37Z] [SKIP] [admin] NVAPI DRS 0x20C1221E (Threaded optimization) already compliant in Base Profile (val=0x00000001, loc=0).
+[2026-11-25T14:12:37Z] [SKIP] [admin] NVAPI DRS 0x00AC8497 (Shader disk cache maximum size) already compliant in Base Profile (val=0xFFFFFFFF, loc=0).
+[2026-11-25T14:12:37Z] [INFO] [admin] Lenovo SmartFanMode (read-only, untouched): Registry=2, WMI=3.
+[2026-11-25T14:12:37Z] [INFO] [admin] --- F9: Services & Scheduled Tasks Cleanup ---
+[2026-11-25T14:12:37Z] [SKIP] [admin] Service 'PCManager Service Store' already Stopped and Disabled (Start=4).
+[2026-11-25T14:12:37Z] [SKIP] [admin] Service 'MapsBroker' already Stopped and Disabled (Start=4).
+[2026-11-25T14:12:37Z] [SKIP] [admin] Service 'RemoteRegistry' already Stopped and Disabled (Start=4).
+[2026-11-25T14:12:37Z] [SKIP] [admin] Service 'RetailDemo' already Stopped and Disabled (Start=4).
+[2026-11-25T14:12:37Z] [SKIP] [admin] Service 'Fax' is absent in SCM; skipping cleanly.
+[2026-11-25T14:12:37Z] [SKIP] [admin] Service 'WalletService' already Stopped and Disabled (Start=4).
+[2026-11-25T14:12:37Z] [SKIP] [admin] Service 'PhoneSvc' already Stopped and Disabled (Start=4).
+[2026-11-25T14:12:37Z] [SKIP] [admin] Service 'wisvc' already Stopped and Disabled (Start=4).
+[2026-11-25T14:12:37Z] [SKIP] [admin] Service 'NetworkDaemon' already Stopped and Disabled (Start=4).
+[2026-11-25T14:12:37Z] [APPLIED] [admin] Stopped service 'WSearch'.
+[2026-11-25T14:12:37Z] [SKIP] [admin] Service 'TrkWks' already Stopped and Manual (Start=3).
+[2026-11-25T14:12:37Z] [APPLIED] [admin] Stopped service 'lfsvc'.
+[2026-11-25T14:12:37Z] [SKIP] [admin] Service 'Spooler' already Stopped and Manual (Start=3).
+[2026-11-25T14:12:38Z] [INFO] [admin] Protected services untouched: WinDefend=Running/Automatic; SecurityHealthService=Running/Manual; NVDisplay.ContainerLocalSystem=Running/Automatic; LenovoVantageService=Running/Automatic; Audiosrv=Running/Automatic; RtkAudioUniversalService=Running/Automatic; AMD External Events Utility=Running/Automatic; WSLService=Running/Automatic.
+[2026-11-25T14:12:39Z] [SKIP] [admin] Scheduled task '\AMDRyzenMasterSDKTask' already Disabled.
+[2026-11-25T14:12:39Z] [SKIP] [admin] Scheduled task '\NvDriverUpdateCheckDaily_{B2FE1952-0186-46C3-BAEC-A80AA35AC5B8}' already Disabled.
+[2026-11-25T14:12:39Z] [SKIP] [admin] Scheduled task '\NVIDIA App SelfUpdate_{B2FE1952-0186-46C3-BAEC-A80AA35AC5B8}' already Disabled.
+[2026-11-25T14:12:39Z] [SKIP] [admin] Scheduled task '\OneDrive Reporting Task-S-1-5-21-700623698-3215751055-1624338054-1001' already Disabled.
+[2026-11-25T14:12:39Z] [SKIP] [admin] Scheduled task '\OneDrive Standalone Update Task-S-1-5-21-700623698-3215751055-1624338054-1001' already Disabled.
+[2026-11-25T14:12:39Z] [SKIP] [admin] Scheduled task '\OneDrive Startup Task-S-1-5-21-700623698-3215751055-1624338054-1001' already Disabled.
+[2026-11-25T14:12:39Z] [SKIP] [admin] Scheduled task '\StartCN' already Disabled.
+[2026-11-25T14:12:39Z] [SKIP] [admin] Scheduled task '\StartDVR' already Disabled.
+[2026-11-25T14:12:39Z] [SKIP] [admin] Scheduled task '\Microsoft\Windows\Application Experience\MareBackup' already Disabled.
+[2026-11-25T14:12:39Z] [SKIP] [admin] Scheduled task '\Microsoft\Windows\Application Experience\Microsoft Compatibility Appraiser Exp' already Disabled.
+[2026-11-25T14:12:39Z] [SKIP] [admin] Scheduled task '\SoftLanding\S-1-5-21-700623698-3215751055-1624338054-1001\SoftLandingCreativeManagementTask' already Disabled.
+[2026-11-25T14:12:39Z] [INFO] [admin] Protected task '\Users\Usuario\NVIDIA Shader Compiler' untouched (State=Ready).
+[2026-11-25T14:12:39Z] [INFO] [admin] --- F10: VBS / HVCI Gaming Optimization ---
+[2026-11-25T14:12:39Z] [APPLIED] [admin] Applied VBS/HVCI gaming mode via toggle_vbs_hypervisor.ps1 (KeepHypervisor=True). REBOOT REQUIRED for VBS/Hypervisor changes to take effect. Note: If Hypervisor was set off, WSL2/Docker require 'scripts/toggle_vbs_hypervisor.ps1 -Mode wsl_docker' + reboot to re-enable.
+[2026-11-25T14:12:39Z] [INFO] [admin] Completed apply_os_gpu_admin.ps1 cleanly (DryRun=False).
